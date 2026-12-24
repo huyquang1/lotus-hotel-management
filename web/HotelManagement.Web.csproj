@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MySqlConnector" Version="2.6.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../Domain/**/*.cs" Link="Shared/Domain/%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="../Application/**/*.cs" Link="Shared/Application/%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="../Infrastructure/**/*.cs" Link="Shared/Infrastructure/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
