@@ -120,8 +120,8 @@ FROM (
 ) seed JOIN room_types rt ON rt.name=seed.type_name;
 
 INSERT IGNORE INTO users(username,display_name,role,password_salt,password_hash,is_active) VALUES
- ('quanly','Quản lý Lotus','Manager','qqUbMW+Zc6OnJsy8fE8WAA==','a3WeLj+zJM/YROGg+mbRh4hKhFkJZvnpDl/ZI1TevI4=',TRUE),
- ('letan','Lễ tân Lotus','Receptionist','w4584gPaicOJneIt5xoS7Q==','MVru3pXuU6gITLTczHrhicJuAd5wwtfH8QmGS2nT7Rg=',TRUE);
+ ('quanly','Quản lý Lotus','Manager','caa5Md+Oim8qpd68nQWbFg==','5JaQulI4mDuyovaJfPEqhYhqb8V8V6TBLVxoeVuUrCA=',TRUE),
+ ('letan','Lễ tân Lotus','Receptionist','0yaRsMMj6B82ntRMXEYDhg==','NbEfeKi+bHywGpqTO1g4sgjuZQv/mR9fk3T3iHI73V4=',TRUE);
 
 INSERT IGNORE INTO service_items(name, current_price, is_active) VALUES
  ('Nước suối', 15000, TRUE),
